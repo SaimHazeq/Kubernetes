@@ -31,7 +31,6 @@
 
 ---
 
-
 ## **2) Node Issue in Kubernetes**
 
 ### **Step 1: Check Node Status**
@@ -61,7 +60,6 @@
 
 ---
 
-
 ## **3) Docker Build Issue**
 
 ### **Step 1: Check Dockerfile for Syntax Errors**
@@ -90,7 +88,6 @@
 
 ---
 
-
 ## **4) Docker Performance Issue**
 
 ### **Step 1: Check Running Containers & Resource Usage**
@@ -117,7 +114,6 @@
 - Run: `systemctl restart docker` → Restart Docker if issues persist.
 
 ---
-
 
 ## **5) Terraform Deploy Issue**
 
@@ -147,7 +143,6 @@
 
 ---
 
-
 ## **6) Terraform Performance Issue**
 
 ### **Step 1: Identify Bottlenecks in Apply Process**
@@ -173,7 +168,6 @@
 ### **Step 5: Enable Debug Logging**
 
 - Run: `TF_LOG=TRACE terraform apply` → See detailed execution logs.
-
 
 ## **7) Pod Stuck in `Pending` State (Kubernetes)**
 

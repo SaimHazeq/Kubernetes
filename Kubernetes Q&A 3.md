@@ -31,6 +31,7 @@
 
 ---
 
+
 ## **2) Node Issue in Kubernetes**
 
 ### **Step 1: Check Node Status**
@@ -60,6 +61,7 @@
 
 ---
 
+
 ## **3) Docker Build Issue**
 
 ### **Step 1: Check Dockerfile for Syntax Errors**
@@ -88,7 +90,36 @@
 
 ---
 
-## **4) Terraform Deploy Issue**
+
+## **4) Docker Performance Issue**
+
+### **Step 1: Check Running Containers & Resource Usage**
+
+- Run: `docker ps` → See running containers.
+- Run: `docker stats` → Identify containers using high CPU/memory.
+
+### **Step 2: Check Disk Usage**
+
+- Run: `docker system df` → See disk space used by Docker.
+- Run: `docker system prune -a` → Remove unused images and containers (use with caution).
+
+### **Step 3: Check Storage Driver**
+
+- Run: `docker info | grep "Storage Driver"` → Ensure correct storage driver is used.
+
+### **Step 4: Check Network Performance**
+
+- Run: `docker network ls` → See existing networks.
+- Run: `docker network inspect <network-name>` → Check for misconfigurations.
+
+### **Step 5: Restart Docker Service**
+
+- Run: `systemctl restart docker` → Restart Docker if issues persist.
+
+---
+
+
+## **5) Terraform Deploy Issue**
 
 ### **Step 1: Validate Configuration**
 
@@ -116,32 +147,6 @@
 
 ---
 
-## **5) Docker Performance Issue**
-
-### **Step 1: Check Running Containers & Resource Usage**
-
-- Run: `docker ps` → See running containers.
-- Run: `docker stats` → Identify containers using high CPU/memory.
-
-### **Step 2: Check Disk Usage**
-
-- Run: `docker system df` → See disk space used by Docker.
-- Run: `docker system prune -a` → Remove unused images and containers (use with caution).
-
-### **Step 3: Check Storage Driver**
-
-- Run: `docker info | grep "Storage Driver"` → Ensure correct storage driver is used.
-
-### **Step 4: Check Network Performance**
-
-- Run: `docker network ls` → See existing networks.
-- Run: `docker network inspect <network-name>` → Check for misconfigurations.
-
-### **Step 5: Restart Docker Service**
-
-- Run: `systemctl restart docker` → Restart Docker if issues persist.
-
----
 
 ## **6) Terraform Performance Issue**
 
@@ -168,6 +173,7 @@
 ### **Step 5: Enable Debug Logging**
 
 - Run: `TF_LOG=TRACE terraform apply` → See detailed execution logs.
+
 
 ## **7) Pod Stuck in `Pending` State (Kubernetes)**
 

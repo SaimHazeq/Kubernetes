@@ -169,6 +169,7 @@
 
 - Run: `TF_LOG=TRACE terraform apply` → See detailed execution logs.
 
+---
 
 ## **7) Pod Stuck in `Pending` State (Kubernetes)**
 

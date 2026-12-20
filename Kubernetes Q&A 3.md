@@ -31,6 +31,7 @@
 
 ---
 
+
 ## **2) Node Issue in Kubernetes**
 
 ### **Step 1: Check Node Status**
@@ -60,6 +61,7 @@
 
 ---
 
+
 ## **3) Docker Build Issue**
 
 ### **Step 1: Check Dockerfile for Syntax Errors**
@@ -88,6 +90,7 @@
 
 ---
 
+
 ## **4) Docker Performance Issue**
 
 ### **Step 1: Check Running Containers & Resource Usage**
@@ -114,6 +117,7 @@
 - Run: `systemctl restart docker` → Restart Docker if issues persist.
 
 ---
+
 
 ## **5) Terraform Deploy Issue**
 
@@ -143,6 +147,7 @@
 
 ---
 
+
 ## **6) Terraform Performance Issue**
 
 ### **Step 1: Identify Bottlenecks in Apply Process**
@@ -171,6 +176,7 @@
 
 ---
 
+
 ## **7) Pod Stuck in `Pending` State (Kubernetes)**
 
 ### **Step 1: Check Pod Status**
@@ -197,6 +203,7 @@
 
 ---
 
+
 ## **8) Kubernetes Service Not Accessible**
 
 ### **Step 1: Check if Service is Running**
@@ -217,6 +224,7 @@
 - Check cloud provider firewall rules (e.g., AWS Security Groups).
 
 ---
+
 
 ## **9) Kubernetes Ingress Not Working**
 
@@ -239,6 +247,7 @@
 - Check if cert-manager logs show errors: `kubectl logs -l app=cert-manager -n cert-manager`.
 
 ---
+
 
 ## **10) CI/CD Pipeline Failure in Jenkins**
 
@@ -263,6 +272,7 @@
 
 ---
 
+
 ## **11) AWS EC2 Instance Not Accessible**
 
 ### **Step 1: Check Instance Status**
@@ -282,6 +292,7 @@
 - Run: `aws ec2 reboot-instances --instance-ids <instance-id>`.
 
 ---
+
 
 ## **12) AWS S3 Bucket Access Denied**
 
@@ -303,6 +314,7 @@
 
 ---
 
+
 ## **13) High Load on Kubernetes API Server**
 
 ### **Step 1: Check API Server Metrics**
@@ -319,6 +331,7 @@
 - Restart `kube-apiserver` in managed environments.
 
 ---
+
 
 ## **14) Docker Container Exiting Immediately (`CrashLoopBackOff`)**
 
@@ -340,6 +353,7 @@
 - Restart with `docker restart <container-id>`.
 
 ---
+
 
 ## **15) Kubernetes PVC Stuck in `Pending` State**
 

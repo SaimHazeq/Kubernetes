@@ -126,7 +126,7 @@
 **It provides supporting functionality such as logging, monitoring, security, or proxy services without modifying the main application.**
 
 ### 16. What is a pause container? 
-**A Pause Container is a special infrastructure container used b Kubernetes container runtime to establish and maintain the shared namespaces of a Pod.**  
+**A Pause Container is a special infrastructure container used by Kubernetes container runtime to establish and maintain the shared namespaces of a Pod.**  
 **it provides a shared network namespace so that multiple containers inside the same Pod can communicate using localhost and share the same Pod IP address.**
 
 ### 17. What are Liveness probes?

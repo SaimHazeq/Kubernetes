@@ -65,7 +65,7 @@
 **A Pod is called the smallest deployable unit because Kubernetes schedules, deploy, and manages containers through Pods rather than managing individual containers directly.**
 
 ### 4. What is a Deployment? 
-**A Deployment is a Kubernetes resource tat manages and maintain Pods.**  
+**A Deployment is a Kubernetes resource that manages and maintain Pods.**  
 **It ensures the desired number of Pod replicas are running and provides features like scaling, rolling updates, and rollbacks.**
 
 ### 5. What is the difference between Pod and Deployment? 

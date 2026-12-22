@@ -421,7 +421,7 @@ kubectl rollout status deployment/myapp                 #Rollout status
 **A Secret is a Kubernetes object used to store sensitive information such as Passwords, API kays, and authentication tokens.**  
 **Instead of hardcoding credentials inside application code or Docker images, we store them in Secrets.**  
 
-**Secrets Stores non-sensitive information like;**  
+**Secrets Stores Sensitive information like;**  
 - **Database passwords.**
 - **API keys.**
 - **SSH credentials.**

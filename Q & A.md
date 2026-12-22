@@ -441,7 +441,7 @@ kubectl rollout status deployment/myapp                 #Rollout status
 ### 47. How do you pass environment variables from ConfigMap? 
 **We can pass environment variables from a ConfigMap using `envFrom` or `valueFrom`.**  
 
-**With `envFrom`, all key-value pairs from the ConfigMap are inected into the container as environment variables.**  
+**With `envFrom`, all key-value pairs from the ConfigMap are injected into the container as environment variables.**  
 
 **With `valueFrom`. `configMapKeyRef`, we can inject only a specific key. This helps keep application configuration separate from Docker images.**
 

@@ -94,7 +94,7 @@
 **4. ExternalName: Maps a Kubernetes Service to an external DNS name.**  
 
 ### 9. Why do we need Services?   
-**we need Services in Kubernetes because Pods are ephemeral, and their IP addresses can change when they are recreated.**  
+**We need Services in Kubernetes because Pods are ephemeral, and their IP addresses can change when they are recreated.**  
 **A Service provides a stable IP address and DNS name to access Pods.**  
 **It also enables service discovery, load balancing, and communication between different application components.** 
 
